@@ -1,0 +1,17 @@
+connect 127.0.0.1 8080
+create 11 10 "one one"
+create 12 10 "two two"
+create 33 20 "33 no"
+create 14 20 "14 no"
+create 15 20 "15 no"
+create 16 20 "this is 16"
+create 17 20 "this is 20"
+create 1 10 "111 one"
+create 2 10 "22 two"
+delete 1
+delete 11
+delete 1
+create 1 10 "one one"
+create 2 10 "two two"
+read 1
+disconnect
