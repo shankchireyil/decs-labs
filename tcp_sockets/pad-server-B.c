@@ -10,11 +10,11 @@
 
 
 // Protocol message structure
-typedef struct MessageHeader{
+typedef struct MessageHeader
+{
     char command[100];
     int key;
     int value_size;
-    
 
 } MessageHeader;
 

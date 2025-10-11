@@ -15,7 +15,8 @@ pthread_mutex_t mtx = PTHREAD_MUTEX_INITIALIZER;
 pthread_cond_t conds[NUM_THREADS];
 int turn = 0; /* which thread's turn it is (0..NUM_THREADS-1) */
 
-void *worker(void *arg) {
+void *worker(void *arg) 
+{
     int id = *(int *)arg;
     for (int i = 0; i < ITERATIONS; ++i) {
         /* lock to check/modify shared state */
